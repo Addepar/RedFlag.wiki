@@ -2,7 +2,7 @@ RedFlag's CI mode integrates with GitHub Actions to automate the identification 
 
 # Workflow
 
-![CI-Workflow](https://github.com/Addepar/RedFlag/assets/80268918/6e3fbafb-7068-4f86-bae4-e3fa72483b10)
+![CI-Workflow](https://github.com/Addepar/RedFlag/assets/80268918/4baad439-1d12-4bee-89a5-889bb8561c0b)
 
 # GitHub Action Inputs
 
