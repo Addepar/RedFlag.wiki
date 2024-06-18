@@ -18,8 +18,8 @@ RedFlag's CI mode integrates with GitHub Actions to automate the identification 
 | `jira_token`       | No       | Token for Jira integration.                                      | -       |
 | `jira_url`         | No       | Jira API endpoint for integration.                               | -       |
 | `jira_user`        | No       | Username for Jira integration.                                   | -       |
-| `reviewer_teams`   | No       | Comma-separated string of users to request to review the PR.     | -       |
-| `reviewer_users`   | No       | Comma-separated string of teams to request to review the PR.     | -       |
+| `reviewer_teams`   | No       | Comma-separated string of teams to request to review the PR.     | -       |
+| `reviewer_users`   | No       | Comma-separated string of users to request to review the PR.     | -       |
 
 # Usage
 
