@@ -1,4 +1,6 @@
-RedFlag's CI mode integrates with GitHub Actions to automate the identification of Pull Requests (PRs) that need security review. It is highly configurable, accepting custom reviewer lists, PR comments, and full RedFlag configuration files. Similar to RedFlag batch mode, CI mode can integrate with Jira to enrich the PR information, enabling the language model to make more informed decisions. This setup enhances the security review process by efficiently flagging PRs that require attention within the CI/CD pipeline.
+RedFlag's CI mode integrates with GitHub Actions to automate the identification of Pull Requests (PRs) that need security review. It is highly configurable, accepting custom reviewer lists, PR comments, Slack configuration for notifications, and full RedFlag configuration files.
+
+Similar to RedFlag batch mode, CI mode can integrate with Jira to enrich the PR information, enabling the language model to make more informed decisions. This setup enhances the security review process by efficiently flagging PRs that require attention within the CI/CD pipeline.
 
 # Workflow
 
@@ -20,6 +22,9 @@ RedFlag's CI mode integrates with GitHub Actions to automate the identification 
 | `jira_user`        | No       | Username for Jira integration.                                   | -       |
 | `reviewer_teams`   | No       | Comma-separated string of teams to request to review the PR.     | -       |
 | `reviewer_users`   | No       | Comma-separated string of users to request to review the PR.     | -       |
+| `slack_channel`    | No       | Channel ID for posting to Slack.                                 | -       |
+| `slack_headline`   | No       | Message headline for posting to Slack.                           | -       |
+| `slack_token`      | No       | Bot token for authenticating to Slack.                           | -       |
 
 # Usage
 
@@ -65,7 +70,9 @@ jobs:
         jira_token: ${{ secrets.JIRA_TOKEN }}
         jira_url: 'https://YourCompany.atlassian.net'
         jira_user: ${{ secrets.JIRA_USERNAME }}
-        reviewer_users: 'exampleuser,another-reviewer'
+        reviewer_users: 'exampleuser'
+        slack_channel: 'C0123456789'
+        slack_token: ${{ secrets.SLACK_TOKEN }}
         # Additional inputs as needed
 ```
 
