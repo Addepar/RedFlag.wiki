@@ -4,7 +4,7 @@ Similar to RedFlag batch mode, CI mode can integrate with Jira to enrich the PR 
 
 # Workflow
 
-![CI-Workflow](https://github.com/Addepar/RedFlag/assets/80268918/4baad439-1d12-4bee-89a5-889bb8561c0b)
+![CI-Workflow-White-BG](https://github.com/user-attachments/assets/3cd162c0-d079-4c35-8877-af2a64338249)
 
 # GitHub Action Inputs
 
